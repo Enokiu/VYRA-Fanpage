@@ -19,22 +19,22 @@ VYRA is a fictional K-pop group featuring four AI-generated members (Neri, Sola,
 
 ## Picture Showcase
 
-![VYRA home page and Blue Hour teaser](TWICE/img/website/home.jpg)
-![Neri, Sola, Kira and Lumi](TWICE/img/website/profile.jpg)
-![VYRA discography](TWICE/img/website/discography.jpg)
+![VYRA home page and Blue Hour teaser](VYRA/img/website/home.jpg)
+![Neri, Sola, Kira and Lumi](VYRA/img/website/profile.jpg)
+![VYRA discography](VYRA/img/website/discography.jpg)
 
 ## Features
 
 - Added a **parallax effect** to the group picture in the header.
 - Implemented **interactive profile cards** that tilt when you move your mouse over them.
-- Embedded the [**Blue Hour teaser**](TWICE/video/blue-hour.mp4) on the home page.
+- Embedded the [**Blue Hour teaser**](VYRA/video/blue-hour.mp4) on the home page.
 - Used **Swiper** to display VYRA's singles and albums along with their covers and release dates.
 - Made the page **responsive** so you can also view it on your phone.
 
 ## Getting Started
 
 1. Clone the repository.
-2. Open [TWICE/index.html](TWICE/index.html) in your web browser.
+2. Open [VYRA/index.html](VYRA/index.html) in your web browser.
 
 The images and video are included in the repository. The slider and icons need an internet connection.
 
@@ -55,7 +55,7 @@ Use the navigation bar to switch between the different sections.
 - **Profile** – Meet Neri, Sola, Kira and Lumi.
 - **Discography** – Swipe through the releases and click on *View cover* to open the cover in a new tab.
 
-[Image, music and profile card credits](TWICE/img/links.txt) · [Cover credits](TWICE/img/record/credits.txt)
+[Image, music and profile card credits](VYRA/img/links.txt) · [Cover credits](VYRA/img/record/credits.txt)
 
 ## License
 
