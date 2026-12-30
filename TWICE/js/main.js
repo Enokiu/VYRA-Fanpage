@@ -14,10 +14,12 @@ const remap = (value, oldMax, newMax) => {
 window.addEventListener("DOMContentLoaded", (event) => {
 	const cards = document.querySelectorAll(".card");
 	cards.forEach((e) => {
+		e.dataset.rotateX = 0;
+		e.dataset.rotateY = 0;
 		e.addEventListener("mousemove", (event) => {
 			const rect = e.getBoundingClientRect();
-			const centerX = (rect.left + rect.right) / 2;
-			const centerY = (rect.top + rect.bottom) / 2;
+			const centerX = (rect.left + rect.right) / 2 + window.scrollX;
+			const centerY = (rect.top + rect.bottom) / 2 + window.scrollY;
 			const posX = event.pageX - centerX;
 			const posY = event.pageY - centerY;
 			const x = remap(posX, rect.width / 2, angle);
@@ -27,6 +29,7 @@ window.addEventListener("DOMContentLoaded", (event) => {
 		});
 
 		e.addEventListener("mouseout", (event) => {
+			if (e.contains(event.relatedTarget)) return;
 			e.dataset.rotateX = 0;
 			e.dataset.rotateY = 0;
 		});
@@ -34,8 +37,8 @@ window.addEventListener("DOMContentLoaded", (event) => {
 
 	const update = () => {
 		cards.forEach((e) => {
-			let currentX = parseFloat(e.style.getPropertyValue('--rotateY').slice(0, -1));
-			let currentY = parseFloat(e.style.getPropertyValue('--rotateX').slice(0, -1));
+			let currentX = parseFloat(e.style.getPropertyValue('--rotateY'));
+			let currentY = parseFloat(e.style.getPropertyValue('--rotateX'));
 			if (isNaN(currentX)) currentX = 0;
 			if (isNaN(currentY)) currentY = 0;
 			const x = lerp(currentX, e.dataset.rotateX, 0.05);
@@ -48,41 +51,45 @@ window.addEventListener("DOMContentLoaded", (event) => {
 });
 
 
-// Header Parallax Effect
-window.addEventListener('load', function () {
-	const header = document.querySelector('.header');
-	const imageMax = document.querySelector('.image-max');
+const navigation = document.querySelector('.dark-header');
+const icons = document.querySelector('.fixed-icon');
 
-	if (header && imageMax) {
-		header.style.height = imageMax.clientHeight + 'px';
-	}
+const updateIcons = () => {
+	icons.style.visibility = navigation.getBoundingClientRect().bottom > icons.offsetTop ? 'hidden' : 'visible';
+};
+
+updateIcons();
+window.addEventListener('load', updateIcons);
+window.addEventListener('resize', updateIcons);
+window.addEventListener('scroll', updateIcons, { passive: true });
+
+
+// Lokales Video
+const video = document.querySelector('.video-container video');
+const banner = document.querySelector('.video-banner');
+
+banner.hidden = false;
+video.controls = false;
+
+banner.addEventListener('click', () => {
+	banner.hidden = true;
+	video.controls = true;
+	video.play();
 });
 
-window.addEventListener('load', function () {
-	const header = document.querySelector('.header');
-	const imageMax = document.querySelector('.image-max');
-	const background = document.querySelector('.background');
-
-	if (header && imageMax) {
-		header.style.height = imageMax.clientHeight + 'px';
-	}
-
-	window.addEventListener('scroll', () => {
-		const scrollY = window.scrollY;
-		const translateY = scrollY / 2;
-
-		imageMax.style.transform = `translateY(${translateY}px)`;
-		background.style.transform = `translateY(${translateY}px)`;
-	});
-
-	header.style.height = `${imageMax.offsetHeight}px`;
+video.addEventListener('ended', () => {
+	video.controls = false;
+	banner.hidden = false;
 });
 
 
-// Discography Slider, with autoplay  
+// Discography Slider, with autoplay
 var swiper = new Swiper('.blog-slider', {
 	spaceBetween: 30,
 	effect: 'fade',
+	fadeEffect: {
+		crossFade: true,
+	},
 	loop: true,
 	mousewheel: {
 		invert: false,
@@ -92,7 +99,7 @@ var swiper = new Swiper('.blog-slider', {
 		clickable: true,
 	},
 	autoplay: {
-		delay: 5000, //Zeit in ms
+		delay: 5000,
 	},
 	on: {
 		slideChange: function () {
@@ -110,7 +117,7 @@ document.querySelectorAll('.dark-header a').forEach(anchor => {
 		e.preventDefault();
 
 		const targetElement = document.querySelector(this.getAttribute('href'));
-		const offset = 100; // Der zusätzliche Offset von 100 Pixeln
+		const offset = 100;
 
 		if (targetElement) {
 			window.scrollTo({

@@ -1,4 +1,4 @@
-# TWICE Fan Project 
+# VYRA Fan Project
 
 ## Table of Contents
 
@@ -12,32 +12,31 @@
 
 ## Introduction
 
-This project is a fan tribute to the K-pop group TWICE, showcasing HTML, JS and CSS skills.
+I originally made this fanpage for TWICE using HTML, CSS and JavaScript. For this version I kept the layout and gave the page a silver and blue Y2K look.
+
+
+VYRA is a fictional K-pop group featuring four AI-generated members (Neri, Sola, Kira, and Lumi).
 
 ## Picture Showcase
 
-![TWICE Fan Project](TWICE/img/website/1.png)
-![TWICE Fan Project](TWICE/img/website/2.png)
-![TWICE Fan Project](TWICE/img/website/3.png)
+![VYRA home page and Blue Hour teaser](TWICE/img/website/home.jpg)
+![Neri, Sola, Kira and Lumi](TWICE/img/website/profile.jpg)
+![VYRA discography](TWICE/img/website/discography.jpg)
 
 ## Features
-- **Responsive Design**: The website is designed to be accessible and visually appealing across various devices and screen sizes.
 
-- **Image Carousel**: Implemented a dynamic image carousel using the Swiper library, allowing smooth navigation through TWICE's pictures.
-
-- **Interactive Navigation**: Utilized JavaScript to create an interactive navigation experience, enhancing user engagement.
-
-- **Metadata Display**: Integrated a feature to display metadata about TWICE, dynamically updating information without requiring page reloads.
-
-- **Embedded Videos**: Included informative videos within the project, seamlessly embedded for an immersive multimedia experience.
-
-- **Social Media Links**: Incorporated links to TWICE's social media profiles for easy access to their latest updates.
-
+- Added a **parallax effect** to the group picture in the header.
+- Implemented **interactive profile cards** that tilt when you move your mouse over them.
+- Embedded the [**Blue Hour teaser**](TWICE/video/blue-hour.mp4) on the home page.
+- Used **Swiper** to display VYRA's singles and albums along with their covers and release dates.
+- Made the page **responsive** so you can also view it on your phone.
 
 ## Getting Started
 
 1. Clone the repository.
-2. Open the `index.html` file in a web browser.
+2. Open [TWICE/index.html](TWICE/index.html) in your web browser.
+
+The images and video are included in the repository. The slider and icons need an internet connection.
 
 ## Technologies Used
 
@@ -45,28 +44,19 @@ This project is a fan tribute to the K-pop group TWICE, showcasing HTML, JS and 
 - CSS
 - JavaScript
 - jQuery
-- Swiper (CSS framework)
+- Swiper (carousel)
 - Font Awesome (Icon library)
 
 ## Usage
 
-Explore the TWICE fan project by navigating through the different sections:
-- Home
-- Profile
-- Discography
+Use the navigation bar to switch between the different sections.
 
-Watch informative videos and learn more about TWICE's albums.
+- **Home** – Watch the teaser for VYRA's debut single *Blue Hour*.
+- **Profile** – Meet Neri, Sola, Kira and Lumi.
+- **Discography** – Swipe through the releases and click on *View cover* to open the cover in a new tab.
+
+[Image, music and profile card credits](TWICE/img/links.txt) · [Cover credits](TWICE/img/record/credits.txt)
 
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
-
----
-
-One in a Million.
-
-Follow TWICE:
-- [YouTube](https://www.youtube.com/@TWICE)
-- [Instagram](https://www.instagram.com/twicetagram/)
-- [Twitter](https://twitter.com/JYPETWICE?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor)
-

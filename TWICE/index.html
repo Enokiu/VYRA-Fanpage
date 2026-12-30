@@ -3,60 +3,59 @@
 
 <head>
     <meta charset="UTF-8">
-    <title>TWICE</title>
-    <link rel="stylesheet" href="css/style.css">
-    <link rel="shortcut icon" type="image/x-icon" href="img/logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VYRA</title>
+    <link rel="shortcut icon" type="image/png" href="img/star.png" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.3.5/css/swiper.min.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"
         integrity="sha512-iBBXm8fW90+nuLcSKlbmrPcLa0OT92xO1BIsZ+ywDWZCvqsWgccV3gFoRBv0z+8dLJgyAHIhR35VZc2oM/gI1w=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
 
     <div id="home" class="header">
         <div class="image background"></div>
-        <img src="img/bg.png" class="image-max" id="header-bg">
+        <img src="img/bg.webp" alt="VYRA" class="image-max" id="header-bg">
         <div class="image cutout">
-            <img src="img/twice2.png" class="image-max" id="header-cutout">
+            <div class="group-sticky">
+                <img src="img/vyra.webp" width="1962" height="802" alt="Neri, Sola, Kira and Lumi" class="image-max" id="header-cutout">
+            </div>
         </div>
     </div>
     <div class="dark-header">
         <a href="#home">Home</a>
         <a href="#profile">Profile</a>
-        <a href="#discograpgy">Discography</a>
+        <a href="#discography">Discography</a>
     </div>
 
 
-    <!-- Senkrechtes Font Awesome Icon -->
     <div class="fixed-icon">
-        <span><a href="https://www.youtube.com/@TWICE" target="_blank"><i class="fab fa-youtube"></i></a></span>
-        <span><a href="https://www.instagram.com/twicetagram/" target="_blank"><i
-                    class="fab fa-instagram"></i></a></span>
-        <span><a href="https://twitter.com/JYPETWICE?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
-                target="_blank"><i class="fab fa-twitter"></i></a></span>
+        <span><a href="#video" aria-label="Video"><i class="fas fa-play-circle"></i></a></span>
+        <span><a href="#profile" aria-label="Profile"><i class="fas fa-users"></i></a></span>
+        <span><a href="#discography" aria-label="Discography"><i class="fas fa-compact-disc"></i></a></span>
     </div>
-
 
 
     <div class="centered">
 
-        <div class="youtube">
+        <div class="video" id="video">
             <div class="video-content">
-                <h2>What concept is What Is Love Twice?</h2>
-                <p>According to JYP Entertainment, the song is about "the love girls would dream about or imagine after
-                    learning about it through books, movies or dramas" and it has a bright melody and uptempo dance beat
-                    incorporating trap.</p>
+                <h2>Meet VYRA</h2>
+                <p>Neri, Sola, Kira and Lumi are the four members of VYRA, a fictional K-pop group.
+                    In their debut teaser for Blue Hour, they meet on a rooftop just as the lights of Seoul flicker on.</p>
             </div>
 
             <div class="video-container">
-                <!-- Hier kannst du den Link zu deinem Video einfügen -->
-                <a href="https://www.youtube.com/watch?v=i0p1bmr0EmE" target="_blank" data-youtube-id="ze_ie8Ctp60"
-                    class="video-banner js-trigger-video-modal">
-                    <img class="video-banner-img" src="img/what_is_love.jpg" alt="">
-                    <span class="video-banner-headline">Launch From Youtube</span>
+                <video controls playsinline preload="none" poster="img/blue-hour.webp" aria-label="VYRA – Blue Hour teaser">
+                    <source src="video/blue-hour.mp4" type="video/mp4">
+                    <a href="video/blue-hour.mp4">Watch Blue Hour</a>
+                </video>
+                <button class="video-banner" type="button" aria-label="Play Blue Hour teaser" hidden>
+                    <span class="video-banner-headline">Blue Hour · 0:14</span>
                     <i class="fas fa-play video-banner-icon-play"></i>
-                </a>
+                </button>
             </div>
         </div>
 
@@ -66,261 +65,190 @@
                 <div class="card border">
                     <div class="image background"></div>
                     <div class="image cutout">
-                        <img src="img/nayeon/what_is_love.png" class="image-max">
+                        <img src="img/neri.webp" class="image-max" alt="" loading="lazy">
                     </div>
                     <div class="content">
-                        <h2>Nayeon</h2>
+                        <h2>Neri</h2>
                     </div>
                 </div>
                 <div class="card border">
                     <div class="image background"></div>
                     <div class="image cutout">
-                        <img src="img/jeongyeon/what_is_love.png" class="image-max">
+                        <img src="img/sola.webp" class="image-max" alt="" loading="lazy">
                     </div>
                     <div class="content">
-                        <h2>Jeongyeon</h2>
+                        <h2>Sola</h2>
                     </div>
                 </div>
                 <div class="card border">
                     <div class="image background"></div>
                     <div class="image cutout">
-                        <img src="img/momo/what_is_love.png" class="image-max">
+                        <img src="img/kira.webp" class="image-max" alt="" loading="lazy">
                     </div>
                     <div class="content">
-                        <h2>Momo</h2>
+                        <h2>Kira</h2>
                     </div>
                 </div>
                 <div class="card border">
                     <div class="image background"></div>
                     <div class="image cutout">
-                        <img src="img/sana/what_is_love.png" class="image-max">
+                        <img src="img/lumi.webp" class="image-max" alt="" loading="lazy">
                     </div>
                     <div class="content">
-                        <h2>Sana</h2>
+                        <h2>Lumi</h2>
                     </div>
                 </div>
-                <div class="card border">
-                    <div class="image background"></div>
-                    <div class="image cutout">
-                        <img src="img/jihyo/what_is_love.png" class="image-max">
-                    </div>
-                    <div class="content">
-                        <h2>Jihyo</h2>
-                    </div>
-                </div>
-                <div class="card border">
-                    <div class="image background"></div>
-                    <div class="image cutout">
-                        <img src="img/mina/what_is_love.png" class="image-max">
-                    </div>
-                    <div class="content">
-                        <h2>Mina</h2>
-                    </div>
-                </div>
-                <div class="card border">
-                    <div class="image background"></div>
-                    <div class="image cutout">
-                        <img src="img/dahyun/what_is_love.png" class="image-max">
-                    </div>
-                    <div class="content">
-                        <h2>Dahyun</h2>
-                    </div>
-                </div>
-                <div class="card border">
-                    <div class="image background"></div>
-                    <div class="image cutout">
-                        <img src="img/chaeyoung/what_is_love.png" class="image-max">
-                    </div>
-                    <div class="content">
-                        <h2>Chaeyoung</h2>
-                    </div>
-                </div>
-                <div class="card border">
-                    <div class="image background"></div>
-                    <div class="image cutout">
-                        <img src="img/tzuyu/what_is_love.png" class="image-max">
-                    </div>
-                    <div class="content">
-                        <h2>Tzuyu</h2>
-                    </div>
-                </div>
-                <!-- Profile Inhalt -->
             </div>
         </div>
 
 
-        <div id="discograpgy">
+        <div id="discography">
             <h1>DISCOGRAPHY</h1>
             <div class="blog-slider">
                 <div class="swiper-wrapper">
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/the-story-begins.jpg" alt="The Story Begins">
+                            <img src="img/record/blue-hour.webp" alt="Blue Hour">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">20 October 2015</span>
-                            <div class="blog-slider__title">The Story Begins</div>
-                            <div class="blog-slider__text">The Story Begins is the debut mini-album by South Korean girl
-                                group Twice, featuring the single Like Ooh-Ahh</div>
-                            <a href="https://www.youtube.com/watch?v=0rtV5esQT6I" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">12 April 2024</span>
+                            <div class="blog-slider__title">Blue Hour</div>
+                            <div class="blog-slider__text">On their debut single, the four members of VYRA race to a Seoul rooftop to
+                                catch the last few minutes of blue light.</div>
+                            <a href="img/record/blue-hour.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/page-two.jpg" alt="Page Two">
+                            <img src="img/record/flip.webp" alt="Flip">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">25 April 2016</span>
-                            <div class="blog-slider__title">Page Two</div>
-                            <div class="blog-slider__text">Page Two is the second mini-album by South Korean girl group
-                                Twice released with the single Cheer Up.</div>
-                            <a href="https://www.youtube.com/watch?v=c7rCyll5AeY" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">28 June 2024</span>
+                            <div class="blog-slider__title">Flip</div>
+                            <div class="blog-slider__text">Neri finds a message on an old flip phone. The ringtone becomes the hook
+                                of VYRA’s second single.</div>
+                            <a href="img/record/flip.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/lane1.jpg" alt="Lane 1">
+                            <img src="img/record/orbit.webp" alt="Orbit">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">24 October 2016</span>
-                            <div class="blog-slider__title">Twicecoaster: Lane 1</div>
-                            <div class="blog-slider__text">Twicecoaster: Lane 1 is the third mini-album by South Korean
-                                girl
-                                group Twice along with the single TT.</div>
-                            <a href="https://www.youtube.com/watch?v=ePpPVE-GGJw" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">20 September 2024</span>
+                            <div class="blog-slider__title">Orbit</div>
+                            <div class="blog-slider__text">VYRA’s first mini-album brings four solo tracks together on Orbit, a dance
+                                track built around Sola’s harmonies.</div>
+                            <a href="img/record/orbit.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/lane2.jpg" alt="Lane 2">
+                            <img src="img/record/frost.webp" alt="Frost">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">26 December 2019</span>
-                            <div class="blog-slider__title">Twicecoaster: Lane 2</div>
-                            <div class="blog-slider__text">Twicecoaster: Lane 2 is a mini-album by South Korean girl
-                                group
-                                Twice. It is a re-release of their third album Twicecoaster: Lane 1. This was released
-                                with
-                                the new single Knock Knock.</div>
-                            <a href="https://www.youtube.com/watch?v=8A2t_tAjMz8" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">6 December 2024</span>
+                            <div class="blog-slider__title">Frost</div>
+                            <div class="blog-slider__text">For their winter single, Sola and Lumi trade lines over glassy synths and
+                                the soft crunch of footsteps in snow.</div>
+                            <a href="img/record/frost.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/signal.jpg" alt="Signal">
+                            <img src="img/record/high-beam.webp" alt="High Beam">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">15 May 2017</span>
-                            <div class="blog-slider__title">Signal</div>
-                            <div class="blog-slider__text">Signal is the fourth mini-album by the South Korean girl
-                                group
-                                Twice as a download version together with the single of the same name.</div>
-                            <a href="https://www.youtube.com/watch?v=VQtonf1fv_s" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">7 March 2025</span>
+                            <div class="blog-slider__title">High Beam</div>
+                            <div class="blog-slider__text">Kira takes the lead on High Beam. A midnight drive through Seoul sets the
+                                pace for VYRA’s fastest single yet.</div>
+                            <a href="img/record/high-beam.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/twicetagram.jpg" alt="Twicetagram">
+                            <img src="img/record/mirror.webp" alt="Mirror">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">30 October 2017 </span>
-                            <div class="blog-slider__title">Twicetagram</div>
-                            <div class="blog-slider__text">Twicetagram is the first studio album by South Korean girl
-                                group
-                                Twice. The name Twicetagram is a reference to the group's Instagram account, which bears
-                                the
-                                same name.</div>
-                            <a href="https://www.youtube.com/watch?v=V2hlQkVJZhE" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">16 May 2025</span>
+                            <div class="blog-slider__title">Mirror</div>
+                            <div class="blog-slider__text">Two sides of the same breakup play out on Mirror, a duet between Neri and
+                                Kira.</div>
+                            <a href="img/record/mirror.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/merry-happy.jpg" alt="Merry & Happy">
+                            <img src="img/record/pixel-kiss.webp" alt="Pixel Kiss">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">11 December 2017 </span>
-                            <div class="blog-slider__title">Merry & Happy</div>
-                            <div class="blog-slider__text">Merry & Happy is the re-release of Twicetagram, the first
-                                studio
-                                album by South Korean girl group Twice. The album was released as a digital version and
-                                the
-                                CDs hit stores on December 12th.</div>
-                            <a href="https://www.youtube.com/watch?v=zi_6oaQyckM" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">11 July 2025</span>
+                            <div class="blog-slider__title">Pixel Kiss</div>
+                            <div class="blog-slider__text">Lumi turns an arcade crush into a summer single, complete with a chorus of
+                                eight-bit chimes.</div>
+                            <a href="img/record/pixel-kiss.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/what-is-love.jpg" alt="What is Love?">
+                            <img src="img/record/ripple.webp" alt="Ripple">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">9 April 2018 </span>
-                            <div class="blog-slider__title">What is Love?</div>
-                            <div class="blog-slider__text">What Is Love? is the fifth mini-album by South Korean girl
-                                group
-                                Twice. It was released together with the single of the same name.</div>
-                            <a href="https://www.youtube.com/watch?v=i0p1bmr0EmE" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">10 October 2025</span>
+                            <div class="blog-slider__title">Ripple</div>
+                            <div class="blog-slider__text">The title track of VYRA’s second mini-album begins with a single drop of
+                                water. Each member adds a new layer to the beat.</div>
+                            <a href="img/record/ripple.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/summer-nights.jpg" alt="Summer Nights">
+                            <img src="img/record/night-ride.webp" alt="Night Ride">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">9 July 2018</span>
-                            <div class="blog-slider__title">Summer Nights</div>
-                            <div class="blog-slider__text">Summer Nights is a mini-album by South Korean girl group
-                                Twice.
-                                It is a re-release of their fifth album What Is Love?. Summer Nights was released
-                                alongside
-                                the new single Dance the Night Away.</div>
-                            <a href="https://www.youtube.com/watch?v=Fm5iP0S1z9w" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
-
+                            <span class="blog-slider__code">23 January 2026</span>
+                            <div class="blog-slider__title">Night Ride</div>
+                            <div class="blog-slider__text">VYRA’s first full album follows the last train across Seoul. Each song
+                                takes its name from a stop along the way.</div>
+                            <a href="img/record/night-ride.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/more-more.jpg" alt="More & More">
+                            <img src="img/record/replay.webp" alt="Replay">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">1 June 2020</span>
-                            <div class="blog-slider__title">More & More</div>
-                            <div class="blog-slider__text">More & More is the ninth extended play by South Korean girl
-                                group
-                                Twice. It was released by JYP Entertainment and Republic Records. Marketed as the
-                                group's
-                                ninth "mini-album" release, it consists of seven tracks, including the lead single of
-                                the
-                                same name.</div>
-                            <a href="https://www.youtube.com/watch?v=mH0_XpSHkZo" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">10 April 2026</span>
+                            <div class="blog-slider__title">Replay</div>
+                            <div class="blog-slider__text">Two years after their debut, VYRA revisit Blue Hour with a live band and a
+                                new verse written by Sola.</div>
+                            <a href="img/record/replay.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
                     <div class="blog-slider__item swiper-slide">
                         <div class="blog-slider__img">
-                            <img src="img/record/breaktrough.jpg" alt="&Twice">
+                            <img src="img/record/ion.webp" alt="Ion">
                         </div>
                         <div class="blog-slider__content">
-                            <span class="blog-slider__code">26 December 2019</span>
-                            <div class="blog-slider__title">&Twice</div>
-                            <div class="blog-slider__text">&Twice is the second Japanese studio album by South Korean
-                                girl
-                                group Twice. It was released on November 20, 2019 by Warner Music Japan. It includes the
-                                previously released singles "Happy Happy" and "Breakthrough" as well as the title track
-                                "Fake & True".</div>
-                            <a href="https://www.youtube.com/watch?v=ZdKYi5ekshM" target="_blank"
-                                class="blog-slider__button">Watch on Youtube</a>
+                            <span class="blog-slider__code">21 August 2026</span>
+                            <div class="blog-slider__title">Ion</div>
+                            <div class="blog-slider__text">A power cut brings the city to a standstill. On Ion, the four voices carry
+                                the chorus until the bass kicks back in.</div>
+                            <a href="img/record/ion.webp" target="_blank"
+                                class="blog-slider__button">View cover</a>
                         </div>
                     </div>
-                    <!-- Discographie Inhalt -->
                 </div>
                 <div class="blog-slider__pagination"></div>
             </div>
@@ -329,15 +257,12 @@
     </div>
 
     <footer>
-        <p class="footer-text">One in a Million</p>
-        <!-- Hier füge die Icons im Footer ein -->
+        <p class="footer-text">VYRA · Blue Hour</p>
         <div class="footer-icons">
-            One in a Million
-            <span><a href="https://www.youtube.com/@TWICE" target="_blank"><i class="fab fa-youtube"></i></a></span>
-            <span><a href="https://www.instagram.com/twicetagram/" target="_blank"><i
-                        class="fab fa-instagram"></i></a></span>
-            <span><a href="https://twitter.com/JYPETWICE?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"
-                    target="_blank"><i class="fab fa-twitter"></i></a></span>
+            VYRA · Blue Hour
+            <span><a href="#video" aria-label="Video"><i class="fas fa-play-circle"></i></a></span>
+            <span><a href="#profile" aria-label="Profile"><i class="fas fa-users"></i></a></span>
+            <span><a href="#discography" aria-label="Discography"><i class="fas fa-compact-disc"></i></a></span>
         </div>
     </footer>
 
